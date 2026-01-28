@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Ayam Gunting Ummi Rara - Banner</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@700&family=Montserrat:wght@400;700&display=swap');
+    body {
+      margin: 0;
+      padding: 0;
+      min-height: 100vh;
+      background: linear-gradient(120deg, #ffe29f 0%, #a58353 100%);
+      font-family: 'Montserrat', Arial, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    .banner {
+      width: 100vw;
+      max-width: 950px;
+      min-width: 320px;
+      background: rgba(255, 255, 255, 0.98);
+      border-radius: 32px;
+      box-shadow: 0 8px 32px 0 rgba(255,179,71,0.18), 0 2px 16px 0 rgba(255,140,0,0.12);
+      padding: 32px 24px;
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+      border: 3px solid #ffb347;
+      position: relative;
+      overflow: hidden;
+      gap: 32px;
+    }
+    .banner-image {
+      flex: 0 0 260px;
+      max-width: 260px;
+      border-radius: 22px;
+      box-shadow: 0 4px 24px #ffb34755;
+      background: #fff7e6;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      min-height: 220px;
+    }
+    .banner-image img {
+      width: 100%;
+      height: auto;
+      border-radius: 18px;
+      object-fit: cover;
+      display: block;
+    }
+    .banner-content {
+      flex: 1 1 0;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      z-index: 1;
+    }
+    .title {
+      font-family: 'Orbitron', Arial, sans-serif;
+      font-size: 2.3rem;
+      font-weight: bold;
+      color: #ff8800;
+      margin-bottom: 10px;
+      letter-spacing: 2px;
+      text-align: left;
+      text-shadow: 0 0 8px #fff2cc, 0 2px 0 #ffb347;
+    }
+    .subtitle {
+      font-size: 1.1rem;
+      color: #ff8800;
+      margin-bottom: 22px;
+      text-align: left;
+      font-family: 'Montserrat', Arial, sans-serif;
+    }
+    .price-list {
+      width: 100%;
+      max-width: 420px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      margin-bottom: 18px;
+    }
+    .item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 1.13rem;
+      background: linear-gradient(90deg, #fff7e6 0%, #ffe29f 100%);
+      border-radius: 12px;
+      padding: 10px 18px;
+      box-shadow: 0 2px 8px rgba(255,179,71,0.08);
+      border-left: 5px solid #ffb347;
+      border-right: 5px solid #ff8800;
+      transition: transform 0.15s;
+    }
+    .item-name {
+      font-weight: 500;
+      color: #ff8800;
+      letter-spacing: 1px;
+      text-shadow: 0 0 4px #fff2cc;
+    }
+    .item-price {
+      font-weight: bold;
+      color: #27ae60;
+      font-size: 1.1em;
+      text-shadow: 0 0 6px #ffb34777;
+    }
+    .order-buttons {
+      display: flex;
+      gap: 14px;
+      margin-top: 10px;
+      flex-wrap: wrap;
+      justify-content: flex-start;
+    }
+    .wa-btn {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      background: linear-gradient(90deg, #ffb347 0%, #ff8800 100%);
+      color: #fff;
+      font-weight: bold;
+      font-size: 1.1rem;
+      border: none;
+      border-radius: 999px;
+      padding: 11px 22px;
+      cursor: pointer;
+      box-shadow: 0 2px 16px #ffb34744;
+      text-decoration: none;
+      transition: background 0.18s, transform 0.13s;
+      outline: none;
+      margin-bottom: 8px;
+    }
+    .wa-btn:hover {
+      background: linear-gradient(90deg, #c56c07 0%, #dd850a 100%);
+      transform: translateY(-2px) scale(1.04);
+      box-shadow: 0 4px 24px #ffb34777;
+    }
+    .wa-icon {
+      width: 22px;
+      height: 22px;
+      filter: drop-shadow(0 0 4px #b98f5488);
+    }
+    @media (max-width: 800px) {
+      .banner {
+        flex-direction: column;
+        gap: 18px;
+        padding: 18px 6px;
+        border-radius: 18px;
+      }
+      .banner-image {
+        max-width: 100%;
+        min-height: 160px;
+      }
+      .banner-content {
+        align-items: center;
+      }
+      .title, .subtitle {
+        text-align: center;
+        width: 100%;
+      }
+      .order-buttons {
+        justify-content: center;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="banner">
+    <div class="banner-image">
+      <!-- Replace the src below with your own Ayam Gunting image if you have one -->
+      <img src="" alt="" />
+    </div>
+    <div class="banner-content">
+      <div class="title">Ayam Gunting Ummi Rara</div>
+      <div class="subtitle">Sedap, rangup & harga berpatutan!<br>Order terus di WhatsApp 👇</div>
+      <div class="price-list">
+        <div class="item">
+          <span class="item-name">Ayam Gunting (L)</span>
+          <span class="item-price">RM11</span>
+        </div>
+        <div class="item">
+          <span class="item-name">Ayam Gunting Isi</span>
+          <span class="item-price">RM11</span>
+        </div>
+        <div class="item">
+          <span class="item-name">Ayam Satay</span>
+          <span class="item-price">RM3 - RM5</span>
+        </div>
+        <div class="item">
+          <span class="item-name">Sosej Cheese</span>
+          <span class="item-price">RM5</span>
+        </div>
+        <div class="item">
+          <span class="item-name">Mini Sosej</span>
+          <span class="item-price">RM1</span>
+        </div>
+        <div class="item">
+          <span class="item-name">Sotong Rangup</span>
+          <span class="item-price">RM9</span>
+        </div>
+        <div class="item">
+          <span class="item-name">Sotong Raja</span>
+          <span class="item-price">RM10 - RM15</span>
+        </div>
+      </div>
+      <div class="order-buttons">
+        <a class="wa-btn" href="https://wa.me/601133411779?text=Hi%20Zira%2C%20saya%20nak%20order%20Ayam%20Gunting%20Ummi%20Rara!" target="_blank">
+          <img class="wa-icon" src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp" />
+          Order WhatsApp Zira
+        </a>
+        <a class="wa-btn" href="https://wa.me/60173245091?text=Hi%20Shafiq%2C%20saya%20nak%20order%20Ayam%20Gunting%20Ummi%20Rara!" target="_blank">
+          <img class="wa-icon" src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp" />
+          Order WhatsApp Shafiq
+        </a>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
